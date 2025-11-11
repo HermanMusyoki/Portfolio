@@ -7,6 +7,7 @@ import {
   typescript,
   html,
   css,
+  django,
   reactjs,
   redux,
   tailwind,
@@ -65,8 +66,8 @@ const technologies = [
     icon: html,
   },
   {
-    name: "CSS 3",
-    icon: css,
+    name: "DJANGO",
+    icon: django,
   },
   {
     name: "JavaScript",
